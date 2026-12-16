@@ -2,8 +2,7 @@ schema_version: 1
 
 context:
   name: asgiref
-  version: "3.13.0"
-  python_min: "3.11"
+  version: "3.14.0"
 
 package:
   name: ${{ name|lower }}
@@ -11,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 034cc8cbf72d00553b4be256703ac545120b4e50af13b49dec99da899aeeecb4
+  sha256: 3304fce373d20fcfe5aa986f489e93981e8ef83a002c6fa2525d7a549048f928
 
 build:
   number: 0
